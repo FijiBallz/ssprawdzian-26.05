@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp2.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                 Text="Filip Dobromilski"/>
+            <Label
+                Text="Kalkulator BMI"
+                   BackgroundColor="DarkGreen"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+                <Label
+                Text="Podaj Wagę w Kilogramach :"
+                />
+                <Entry x:Name="Podajwage"
+                   Placeholder="waga"
+                   Keyboard="Numeric"
+                />
+
+                <Label
+                Text="Podaj wzrost w centymetrach :"
+                 />
+                <Entry x:Name="Podajwzrost"
+                  Placeholder="wzrost"
+                   Keyboard="Numeric"
+                 />
+
+
+                <Button
+                x:Name="CalculatingBtn"
+                Text="Oblicz" 
+                    BackgroundColor="ForestGreen"
+                TextColor="white"
+                Clicked="OnCalculatedClicked"
+                HorizontalOptions="Center" />
+
+                <Label x:Name="Wyswietlaniewyniku"
+                       Text=" "
+                       HorizontalOptions="Center"
+                       
+                />
+
+                 <Label 
+                     x:Name="Wyswietlaniekategorii"
+                        Text=" "
+                         HorizontalOptions="Center"
+                  />
+
+
+                 <Label x:Name="Wyświtlanie"
+                        Text=" "
+                        HorizontalOptions="Center"
+                     />
+
+
+
+                   <Label
+                   Text="Autor:08282707653"
+                   HorizontalOptions="Center"
+                    FontSize=" 18"  
+                   />
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
